@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of AirScroll React",
+  "description": "A high-performance React application demonstrating computer vision-based gesture scrolling using MediaPipe.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
